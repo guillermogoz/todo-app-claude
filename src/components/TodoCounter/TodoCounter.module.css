@@ -1,0 +1,6 @@
+.counter {
+  text-align: left;
+  color: var(--text);
+  font-size: 14px;
+  margin: 0 0 12px;
+}

@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import AddTodo from './components/AddTodo/AddTodo'
 import TodoList from './components/TodoList/TodoList'
+import TodoCounter from './components/TodoCounter/TodoCounter'
 import styles from './App.module.css'
 
 function App() {
@@ -29,6 +30,7 @@ function App() {
     <div className={styles.app}>
       <h1>Todo App</h1>
       <AddTodo onAdd={addTodo} />
+      <TodoCounter todos={todos} />
       <TodoList todos={todos} onToggle={toggleTodo} onDelete={deleteTodo} />
     </div>
   )
